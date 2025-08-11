@@ -1,0 +1,2 @@
+# -lgebra-Lineal-C-lculo-III---Proyecto-de-Series-y-Sucesiones
+Programa en Python que muestra la tabla de algunas sucesiones, las gráficas y las compara
